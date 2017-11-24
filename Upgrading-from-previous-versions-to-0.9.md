@@ -1,6 +1,6 @@
 Version 0.9 has introduced breaking changes, mostly motivated by Angular 5 release, which deprecated the `Http` module, in favor of the [HttpClient](https://angular.io/guide/http) module.
 
-As such, the following changes were done in this plugin:
+As such, the following changes were done in `ng-swagger-gen`:
 
 - The `Http` module is no longer used, but `HttpClient` instead;
 - The `HttpClient` module is automatically exported by the generated `ApiModule`;
