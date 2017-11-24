@@ -71,4 +71,6 @@ export class ApiInterceptor implements HttpInterceptor {
 }
 ```
 
-3. You can either change your code to handle `Observable`s (and subscribe to them) or call the `Observable.toPromise()` method to keep the previous semantics.
+3. You can either change your code to handle `Observable`s (and subscribe to them) or call the `Observable.toPromise()` method to keep the previous semantics;
+
+4. The `errorHandler` property in `ng-swagger-gen.json` is no longer used, as the error handler has been removed in favor of `HttpClient`'s interceptors. If that property is in `ng-swagger-gen.json`, remove it.
