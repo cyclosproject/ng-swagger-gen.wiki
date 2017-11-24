@@ -12,7 +12,7 @@ As such, the following changes were done in `ng-swagger-gen`:
 
 So, here is a checklist for the migration from previous versions:
 
-1. Instead of setting the static `ApiConfiguration.rootUrl`, inject the `ApiConfiguration` in some other service in your application and initialize it from there. Alternatively, define a provide an `APP_INITIALIZER` in your root module, like this:
+1. Instead of setting the static `ApiConfiguration.rootUrl`, inject the `ApiConfiguration` in some other service in your application and initialize it from there. Alternatively, define a provider for `APP_INITIALIZER` in your root module, like this:
 ```typescript
 export function initApiConfiguration(config: ApiConfiguration): Function {
   return () => {
